@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "WarpDEX verified multi-DEX aggregator contracts and Hardhat tests for Robinhood Mainnet (#4663).",
-  "homepage": "https://wardex.site",
+  "homepage": "https://warpdex.site",
   "author": "warpdex",
   "contributors": [
     {
       "name": "warpdex",
-      "url": "https://wardex.site"
+      "url": "https://warpdex.site"
     }
   ],
   "license": "MIT",

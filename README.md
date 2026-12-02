@@ -6,6 +6,7 @@
   <p><strong>Verified Multi-DEX Aggregator &amp; Atomic Fee Settlement Contracts for Robinhood Mainnet (<code>#4663</code>)</strong></p>
 
   <p>
+    <a href="https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml"><img src="https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml/badge.svg" alt="Contracts CI" /></a>
     <a href="https://repo.sourcify.dev/contracts/full_match/4663/0xfD17b82C7896329De26617eC1593c05721d14513/"><img src="https://img.shields.io/badge/Sourcify-Exact%20Match%20%2360471590-10b981?style=flat-square" alt="Sourcify" /></a>
     <a href="https://robin.etherscan.io/address/0xfD17b82C7896329De26617eC1593c05721d14513#code"><img src="https://img.shields.io/badge/Etherscan-Verified-6366f1?style=flat-square" alt="Etherscan" /></a>
     <a href="https://robinhoodchain.blockscout.com/address/0xfD17b82C7896329De26617eC1593c05721d14513?tab=contract"><img src="https://img.shields.io/badge/Blockscout-Verified-0ea5e9?style=flat-square" alt="Blockscout" /></a>
@@ -13,7 +14,7 @@
   </p>
 </div>
 
-Official portal: [https://wardex.site](https://wardex.site) · Execution SDK: [warpdex-agent-kit](https://github.com/warpdexproject/warpdex-agent-kit)
+Official portal: [https://warpdex.site](https://warpdex.site) · Execution SDK: [warpdex-agent-kit](https://github.com/warpdexproject/warpdex-agent-kit)
 
 ---
 
@@ -80,4 +81,4 @@ npx hardhat test
 
 ## Maintainer
 
-Maintained by **warpdex** ([https://wardex.site](https://wardex.site)) under the [MIT License](./LICENSE).
+Maintained by **warpdex** ([https://warpdex.site](https://warpdex.site)) under the [MIT License](./LICENSE).

@@ -18,4 +18,4 @@
 
 ## Responsible Disclosure
 
-If you discover a potential vulnerability in `WarpdexAggregator.sol` or deployment scripts, please open a private security advisory on GitHub or contact the maintainer team via https://wardex.site before public disclosure.
+If you discover a potential vulnerability in `WarpdexAggregator.sol` or deployment scripts, please open a private security advisory on GitHub or contact the maintainer team via https://warpdex.site before public disclosure.
