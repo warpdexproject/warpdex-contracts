@@ -1,0 +1,35 @@
+{
+  "name": "warpdex-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WarpDEX verified multi-DEX aggregator contracts and Hardhat tests for Robinhood Mainnet (#4663).",
+  "homepage": "https://wardex.site",
+  "author": "warpdex",
+  "contributors": [
+    {
+      "name": "warpdex",
+      "url": "https://wardex.site"
+    }
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/warpdexproject/warpdex-contracts.git"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:robinhood": "hardhat run scripts/deploy-robinhood.js --network robinhood"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "2.0.7",
+    "@nomicfoundation/hardhat-ethers": "3.0.6",
+    "@nomicfoundation/hardhat-verify": "2.0.10",
+    "chai": "4.5.0",
+    "ethers": "6.13.4",
+    "hardhat": "2.22.17"
+  },
+  "optionalDependencies": {
+    "@nomicfoundation/edr-win32-x64-msvc": "^0.26.0"
+  }
+}

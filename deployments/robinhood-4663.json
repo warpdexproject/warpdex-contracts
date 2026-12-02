@@ -1,0 +1,30 @@
+{
+  "chainId": 4663,
+  "network": "Robinhood Chain Mainnet",
+  "contractName": "WarpdexAggregator",
+  "address": "0xfD17b82C7896329De26617eC1593c05721d14513",
+  "owner": "0xa7b5B1c1743625C4aD33CBB3D1b666413C6AeD80",
+  "treasury": "0xca14E1138C92A64A6F725e9218d071784246E735",
+  "weth": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+  "v3Router02": "0xCaf681a66D020601342297493863E78C959E5cb2",
+  "ponsFactory": "0x7eD598BcEf8bd9Edd8C97A195C6d13f40801EC7e",
+  "feeBps": 20,
+  "maxFeeBps": 100,
+  "paused": false,
+  "approvedRouters": {
+    "0xcaf681a66d020601342297493863e78c959e5cb2": true,
+    "0x8876789976decbfcbbbe364623c63652db8c0904": true,
+    "0xe33e9e479df8802cb0866d5d05258bec4cf62948": true,
+    "0x6131b5fae19ea4f9d964eac0408e4408b66337b5": true,
+    "0x6868d319c8c9a78f7d39dc3602c5c917315132d7": true
+  },
+  "deployerRemainingEth": "0.005278349353813695",
+  "verification": {
+    "sourcifyMatch": "exact_match",
+    "sourcifyMatchId": "60471590",
+    "sourcifyUrl": "https://repo.sourcify.dev/contracts/full_match/4663/0xfD17b82C7896329De26617eC1593c05721d14513/",
+    "etherscanUrl": "https://robin.etherscan.io/address/0xfD17b82C7896329De26617eC1593c05721d14513#code",
+    "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0xfD17b82C7896329De26617eC1593c05721d14513?tab=contract"
+  },
+  "deployedAt": "2026-12-02T09:42:05.801Z"
+}
